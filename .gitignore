@@ -1,0 +1,7 @@
+# Compiled C programs
+double
+minstohours
+*.out
+
+# macOS metadata
+.DS_Store
