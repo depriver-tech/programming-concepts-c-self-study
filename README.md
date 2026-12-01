@@ -4,6 +4,7 @@ Small C programs and exercises for learning programming concepts step by step.
 
 ## Current exercises
 
+- `programming-concepts-in-c.pdf` — course reference PDF.
 - `minstohours.c` — converts minutes into hours and remaining minutes, with basic input validation.
 - `double.c` — demonstrates integer division, floating-point division, and the modulus operator.
 
