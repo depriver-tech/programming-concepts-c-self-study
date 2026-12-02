@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include "ney.h"
 
 
 // this Program aims to solve the problem by converting minutes to hours and minutes. 
@@ -22,7 +23,7 @@
 
 
 
-int main(){
+int main(void){
     int minutes;
     int hours;
     int remaining_minutes;
@@ -34,8 +35,8 @@ int main(){
         printf("Invalid input. Please enter a non-negative number of minutes.\n");
 
     }else{
-        hours = minutes / 60;
-        remaining_minutes = minutes % 60;
+        hours = ney_hours_from_minutes(minutes);
+        remaining_minutes = ney_remaining_minutes(minutes);
         printf("%d minutes is equal to %d hours and %d minutes.\n", minutes, hours, remaining_minutes);
     }
     

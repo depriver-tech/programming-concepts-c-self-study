@@ -1,6 +1,8 @@
 # Compiled C programs
 double
 minstohours
+progamcontroll
+stddlib
 *.out
 
 # macOS metadata
